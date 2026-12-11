@@ -202,14 +202,43 @@ static void copy_tree(const fs::path& src, const fs::path& dst) {
     }
 }
 
+static fs::path launch_bat_path(const fs::path& game, const string& id) {
+    return game / (id + ".bat");
+}
+
+static void write_launch_bat(const fs::path& game, const string& id, const string& engine) {
+    fs::path bat = launch_bat_path(game, id);
+    std::ofstream f(bat, std::ios::binary | std::ios::trunc);
+    if (!f) throw std::runtime_error("cannot write " + bat.string());
+    f << "@echo off\r\n";
+    f << "cd /d \"%~dp0\"\r\n";
+    if (engine == "m2ex") {
+        f << "if exist M2EX.exe (\r\n";
+        f << "  M2EX.exe -mod:mods/" << id << "\r\n";
+        f << ") else (\r\n";
+        f << "  medieval2.exe -mod:mods/" << id << "\r\n";
+        f << ")\r\n";
+    } else {
+        f << "if exist REX.exe (\r\n";
+        f << "  REX.exe -mod:mods/" << id << " -nm\r\n";
+        f << ") else (\r\n";
+        f << "  echo REX.exe not found in this folder.\r\n";
+        f << ")\r\n";
+    }
+    f << "if errorlevel 1 pause\r\n";
+    std::cout << "launcher " << bat << "\n";
+}
+
 static void usage() {
     std::cout <<
       "rex_testhub - REX/M2EX build detector and private test-pack installer\n\n"
       "  rex_testhub check --game-dir <path> [--matrix <matrix.json>] [--json]\n"
       "  rex_testhub list [--matrix <matrix.json>]\n"
       "  rex_testhub install --pack <id> --game-dir <path> [--matrix <matrix.json>] [--force]\n"
+      "  rex_testhub batch --game-dir <path> [--matrix <matrix.json>] [--force]\n"
       "  rex_testhub help\n\n"
-      "Packs with install=modfolder are copied to <game>/mods/<pack-id>.\n";
+      "Packs with install=modfolder are copied to <game>/mods/<pack-id>;\n"
+      "a <pack-id>.bat launcher is written to the game directory.\n";
 }
 
 int main(int argc, char** argv) {
@@ -256,6 +285,22 @@ int main(int argc, char** argv) {
             }
             return 0;
         }
+        if (cmd == "batch") {
+            if (args["--game-dir"].empty()) { std::cerr << "batch needs --game-dir\n"; return 2; }
+            fs::path game = args["--game-dir"];
+            int made = 0;
+            for (const auto& p : m.packs) {
+                if (!p.has_path || p.install != "modfolder") continue;
+                fs::path moddir = game / "mods" / p.id;
+                if (!fs::is_directory(moddir)) continue;
+                fs::path bat = launch_bat_path(game, p.id);
+                if (fs::exists(bat) && !force) { std::cout << "exists " << bat << "\n"; continue; }
+                write_launch_bat(game, p.id, p.engine);
+                ++made;
+            }
+            std::cout << "launchers written: " << made << "\n";
+            return 0;
+        }
         if (cmd == "install") {
             string id = args["--pack"];
             fs::path game = args["--game-dir"];
@@ -271,6 +316,7 @@ int main(int argc, char** argv) {
             } else {
                 std::cerr << "this C++ build only installs modfolder packs; use the Python installer for overlay packs\n"; return 1;
             }
+            write_launch_bat(game, id, it->engine);
             std::cout << "Installed " << id << " to " << destination << "\n";
             return 0;
         }
