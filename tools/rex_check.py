@@ -222,7 +222,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  [{mark}] {rec['pack']}  status={rec['status']}  requires={', '.join(rec['requires']) or 'none'}")
         if rec["path"] and Path(rec["path"]).is_dir():
             print(f"           {rec['path']}")
-    print("\nUse tools/install_pack.py to copy an overlay pack into a mod folder.")
+    print("\nPublic hub: no test packs are published here. Private packs are shared with testers separately.")
     return 0
 
 
