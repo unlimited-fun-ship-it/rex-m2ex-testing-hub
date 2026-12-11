@@ -1,0 +1,76 @@
+name: Test report
+description: Post evidence that a test pack passed or failed
+title: "[test] <pack-id> — <pass/fail> — <build>"
+labels: ["test-report", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing. Read `docs/PRIVACY.md` before attaching logs or screenshots.
+  - type: input
+    id: pack
+    attributes:
+      label: Test pack ID
+      placeholder: rex-prompt-basics
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Engine build hash
+      description: The 7+ character hash printed by `tools/rex_check.py`, or paste the `Build:` line from system.log.txt.
+      placeholder: fe8291f3f
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine
+      options: ["REX", "M2EX"]
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Overall result
+      options: ["PASS", "FAIL", "PARTIAL", "BLOCKED (could not run)"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: Game/mod, turn, pack, any other mods active.
+      placeholder: Loaded R2, ended turn, prompt appeared on Roma.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What happened vs expected
+    validations:
+      required: true
+  - type: textarea
+    id: log_markers
+    attributes:
+      label: Relevant log markers
+      description: Paste only the relevant lines, not the whole log.
+      placeholder: "[script_log] prompt_yes"
+  - type: checkboxes
+    id: evidence
+    attributes:
+      label: Attachments
+      options:
+        - label: I attached system.log.txt (sanitised)
+          required: true
+        - label: I attached screenshots where visual behaviour matters
+        - label: I attached a crash report/dump only because a maintainer asked
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything else, e.g. suspected cause, reproducibility.
+  - type: markdown
+    attributes:
+      value: |
+        Drag files into the comment box after opening this issue. Do not paste account names or unredacted personal paths.

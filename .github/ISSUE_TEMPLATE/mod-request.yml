@@ -1,0 +1,26 @@
+name: Test pack request
+description: Request a new mod-foldered test pack or a feature coverage area
+title: "[pack] <feature or feature group>"
+labels: ["pack-request", "needs-triage"]
+body:
+  - type: textarea
+    id: feature
+    attributes:
+      label: Feature(s) to cover
+      description: RR command/condition/event names, or a PR/merge area.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: What can break, and what a tester should observe.
+    validations:
+    required: false
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Engine
+      options: ["REX", "M2EX", "Both"]
+    validations:
+      required: true
