@@ -45,6 +45,15 @@ Test packs and their installers are maintained privately. When you have a privat
 
 This public repo contains the build matrix and test framework only. The pack catalogue and current per-pack results are kept in the private repository.
 
+## What is here
+
+- `rex_testhub` — C++ build detector / modfolder installer / `.bat` launcher generator
+- `rex_feature_scan` — C++ scanner for catalogued mod features
+- build matrix for the current merged and specialized builds
+- evidence issue forms and privacy rules
+
+See [docs/FEATURE_SCOPE.md](docs/FEATURE_SCOPE.md) and [docs/FERAL_DOCS.md](docs/FERAL_DOCS.md).
+
 Known feature areas covered by private test packs include native prompts, religion changes, the merged 2022 senate paths and UI cards. Publicly reported results will still be summarised in [MATRIX.md](MATRIX.md).
 
 ## Safety and privacy

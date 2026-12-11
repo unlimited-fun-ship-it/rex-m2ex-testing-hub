@@ -21,7 +21,11 @@
         "merge_2022_senate",
         "store_counter",
         "select_captial",
-        "stop_point_at_indicator"
+        "stop_point_at_indicator",
+        "hd_visuals",
+        "autoreplenish",
+        "battle_scripting",
+        "rr_scripting_tour"
       ]
     },
     {

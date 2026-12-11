@@ -33,3 +33,5 @@ A feature is **passed** only when the evidence includes:
 - at least one screenshot where visual behaviour matters
 
 Compile-only checks belong in the build notes, not in this matrix.
+- The public hub publishes no test packs.
+- Build feature tags include merged 2022/PR 434 senate support, HD visuals, autoreplenishment and the RR scripting surface.
