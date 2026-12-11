@@ -13,9 +13,10 @@ This is a personal testing surface. It does not publish official engine releases
 
 ## Quick start
 
-1. Install Python 3.10+ (a packaged checker binary will be attached to releases later).
-2. Download a test pack from this repo or its Releases.
-3. Run:
+This public repo holds the framework only. Test packs are kept in a private repository and are shared with individual testers, not published here.
+
+1. Install Python 3.10+.
+2. Run:
 
 ```bash
 python tools/rex_check.py --game-dir "C:/Program Files (x86)/Steam/steamapps/common/Rome Total War Gold"
@@ -25,10 +26,8 @@ The checker prints:
 
 - detected engine and build hash
 - matching matrix build
-- recommended test packs
-- features those packs cover
 
-Then follow the pack README, run the game, and open a **Test report** issue with:
+Test packs and their installers are maintained privately. When you have a private pack, follow its README, run the game, and open a **Test report** issue with:
 
 - pack ID and engine build hash
 - pass/fail per test
@@ -38,15 +37,9 @@ Then follow the pack README, run the game, and open a **Test report** issue with
 
 ## Status
 
-The live status is in [MATRIX.md](MATRIX.md) and [matrix.json](matrix.json).
+This public repo contains the build matrix and test framework only. The pack catalogue and current per-pack results are kept in the private repository.
 
-| Pack | Engine | Status | Covers |
-|---|---|---|---|
-| `rex-prompt-basics` | REX | **passed** (author test, 2026-12-10) | `message_prompt`, `ScriptPromptCallback` |
-| `rex-add-religion` | REX | **passed** (author test, 2026-12-10) | `add_religion` |
-| `rex-ui-cards` | REX | planned | UI card enable/disable |
-| `rex-merge-2022-smoke` | REX | needs test | merged 2022 + PR 434 senate paths |
-| `m2ex-smoke` | M2EX | needs test | M2EX basic campaign load |
+Known feature areas covered by private test packs include native prompts, religion changes, the merged 2022 senate paths and UI cards. Publicly reported results will still be summarised in [MATRIX.md](MATRIX.md).
 
 ## Safety and privacy
 
@@ -56,7 +49,7 @@ Do **not** upload full commercial game data, copyrighted assets, account details
 
 - `matrix.json` — machine-readable build/pack matrix
 - `MATRIX.md` — human-readable status
-- `mods/` — test packs
+- `mods/` — reserved; actual test packs live in the private repository
 - `tools/rex_check.py` — local build detector and pack recommender
 - `tools/install_pack.py` — copies an overlay pack into a selected mod folder
 - `.github/ISSUE_TEMPLATE/test-report.yml` — evidence submission form

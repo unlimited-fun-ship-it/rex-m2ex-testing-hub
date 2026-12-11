@@ -25,8 +25,8 @@ def main() -> int:
     if matrix.get("schema") != 1:
         fail("matrix.json schema must be 1")
     packs = matrix.get("packs", [])
-    if not isinstance(packs, list) or not packs:
-        fail("matrix.json has no packs")
+    if not isinstance(packs, list):
+        fail("matrix.json packs must be a list")
     ids = set()
     for pack in packs:
         pid = pack.get("id")

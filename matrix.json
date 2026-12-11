@@ -4,83 +4,68 @@
   "builds": [
     {
       "commit": "fe8291f3f",
-      "engines": ["rex", "m2ex"],
+      "engines": [
+        "rex",
+        "m2ex"
+      ],
       "date": "2026-12-11",
       "label": "merge 2022 + PR 434",
       "features": [
-        "message_prompt", "script_prompt_callback", "ui_cards", "add_religion",
-        "night_battles_enabled", "precious_mine_count", "senate_script",
-        "merge_2022_senate", "store_counter", "select_captial", "stop_point_at_indicator"
+        "message_prompt",
+        "script_prompt_callback",
+        "ui_cards",
+        "add_religion",
+        "night_battles_enabled",
+        "precious_mine_count",
+        "senate_script",
+        "merge_2022_senate",
+        "store_counter",
+        "select_captial",
+        "stop_point_at_indicator"
       ]
     },
     {
       "commit": "143b967f",
-      "engines": ["rex", "m2ex"],
+      "engines": [
+        "rex",
+        "m2ex"
+      ],
       "date": "2026-12-10",
       "label": "pre-merge scripting port",
       "features": [
-        "message_prompt", "script_prompt_callback", "ui_cards", "add_religion",
-        "night_battles_enabled", "precious_mine_count", "senate_script",
-        "store_counter", "select_captial", "stop_point_at_indicator"
+        "message_prompt",
+        "script_prompt_callback",
+        "ui_cards",
+        "add_religion",
+        "night_battles_enabled",
+        "precious_mine_count",
+        "senate_script",
+        "store_counter",
+        "select_captial",
+        "stop_point_at_indicator"
       ]
     },
     {
       "commit": "97da5ac",
-      "engines": ["rex", "m2ex"],
+      "engines": [
+        "rex",
+        "m2ex"
+      ],
       "date": "2026-12-10",
       "label": "native prompt and UI cards",
       "features": [
-        "message_prompt", "script_prompt_callback", "ui_cards", "add_religion",
-        "night_battles_enabled", "precious_mine_count", "senate_script",
-        "store_counter", "select_captial", "stop_point_at_indicator"
+        "message_prompt",
+        "script_prompt_callback",
+        "ui_cards",
+        "add_religion",
+        "night_battles_enabled",
+        "precious_mine_count",
+        "senate_script",
+        "store_counter",
+        "select_captial",
+        "stop_point_at_indicator"
       ]
     }
   ],
-  "packs": [
-    {
-      "id": "rex-prompt-basics",
-      "engine": "rex",
-      "path": "mods/rex/prompt-basics",
-      "status": "passed",
-      "install": "overlay",
-      "requires_build_features": ["message_prompt", "script_prompt_callback"],
-      "tests": ["prompt appears", "accept fires callback", "decline fires callback"]
-    },
-    {
-      "id": "rex-add-religion",
-      "engine": "rex",
-      "path": "mods/rex/add-religion",
-      "status": "passed",
-      "install": "overlay",
-      "requires_build_features": ["add_religion"],
-      "tests": ["belief breakdown changes", "no script error"]
-    },
-    {
-      "id": "rex-merge-2022-smoke",
-      "engine": "rex",
-      "path": "mods/rex/merge-2022-smoke",
-      "status": "needs-test",
-      "install": "overlay",
-      "requires_build_features": ["merge_2022_senate", "senate_script", "message_prompt"],
-      "tests": ["campaign loads", "senate commands run", "prompt still works"]
-    },
-    {
-      "id": "rex-ui-cards",
-      "engine": "rex",
-      "path": null,
-      "status": "planned",
-      "install": "overlay",
-      "requires_build_features": ["ui_cards"],
-      "tests": ["disable/enable one card type", "all-card variants"]
-    },
-    {
-      "id": "m2ex-smoke",
-      "engine": "m2ex",
-      "path": null,
-      "status": "planned",
-      "install": "modfolder",
-      "requires_build_features": [],
-      "tests": ["campaign loads", "base scripting runs"]
-    }
-  ]
+  "packs": []
 }

@@ -1,10 +1,5 @@
 # Test packs
 
-Layout: `mods/<engine>/<pack-id>/`
+The public repository does not contain test packs for R2 or any other existing mod.
 
-- `pack.json` — machine-readable pack definition
-- `README.md` — what the tester must do and observe
-- `overlay/` — files copied into an existing mod folder (script-only tests)
-- `modfolder/` — reserved for complete standalone mod folders; must not contain commercial game assets
-
-Add a pack entry to `matrix.json` and a row to `MATRIX.md`.
+Actual packs are maintained in the private companion repository and shared with individual testers. The `mods/` directory remains as the future public location for legally distributable, self-contained mod folders only.
