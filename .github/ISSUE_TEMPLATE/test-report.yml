@@ -64,7 +64,7 @@ body:
         - label: I attached system.log.txt (sanitised)
           required: true
         - label: I attached screenshots where visual behaviour matters
-        - label: I attached a crash report/dump only because a maintainer asked
+        - label: I attached a crash report/dump only because the project maintainer asked
   - type: textarea
     id: notes
     attributes:

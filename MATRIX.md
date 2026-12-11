@@ -16,8 +16,8 @@ Last updated: 2026-12-11.
 
 | Pack | Engine | Status | What to test | Evidence |
 |---|---|---|---|---|
-| `rex-prompt-basics` | REX | passed (maintainer) | native prompt appears; Accept/Decline writes counters and fires `ScriptPromptCallback` | private maintainer run, 2026-12-10 (`prompt_yes` logged) |
-| `rex-add-religion` | REX | passed (maintainer) | `add_religion` changes the region belief breakdown | private maintainer run, 2026-12-10 |
+| `rex-prompt-basics` | REX | passed (author test) | native prompt appears; Accept/Decline writes counters and fires `ScriptPromptCallback` | private author run, 2026-12-10 (`prompt_yes` logged) |
+| `rex-add-religion` | REX | passed (author test) | `add_religion` changes the region belief breakdown | private author run, 2026-12-10 |
 | `rex-ui-cards` | REX | planned | `enable_ui_card`, `disable_ui_card`, all-variants | — |
 | `rex-merge-2022-smoke` | REX | needs-test | merged build loads; senate UI/missions still work; RR senate commands work | — |
 | `m2ex-smoke` | M2EX | needs-test | M2EX campaign loads and scripting runs after the merge | — |
