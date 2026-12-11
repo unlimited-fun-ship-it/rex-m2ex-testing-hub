@@ -1,0 +1,44 @@
+# Other Feral documentation — explicit new-feature mentions
+
+This is a focused extraction of explicit “NEW for RR”, “2.0.4 Feature”, “Scripting (New Feature)” and similar markers outside the script dictionaries. It is not the full documentation; use `new_feature_mentions.md` for a broad keyword sweep.
+
+## [data_file_guides/EDB.md](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md)
+
+- **Full List of Conditions** — * `building_present <building name> [queued] [factionwide]` - checks if a building exists at any level. **2.0.4 Feature**: The game now supports: — [line 289](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L289)
+- **Full List of Conditions** — * `building_present_min_level <building name> <level> [queued] [factionwide]` - checks if the building exists at at least the specified level. **2.0.4 Feature**: The game now supports: — [line 292](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L292)
+- **Full List of Conditions** — * `factions { <all/culture/faction name>, }` - checks if the settlement is controlled by a given faction.  **2.0.4 Feature**: The game now supports: — [line 297](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L297)
+- **Full List of Conditions** — * `building_factions { <all/culture/faction name>, }` **2.0.4 Feature**: checks if the building was built by a given faction. This allows modders to restrict units or building recuitment based on the faction that built the building instead of the faction that  — [line 304](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L304)
+- **Full List of Conditions** — * `capability <capability name> <number>` **2.0.4 Feature**: checks if the settlement has a capability of at least that amount. This allows you to conditionalise items being available based on settlment capabilties like public order etc — [line 305](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L305)
+- **Full List of Conditions** — * `resource <resource name> [factionwide]` **2.0.4 Feature**: checks if the settlement has that resource can also use `factionwide` as a check to check if the resource is found withing the empire. — [line 306](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L306)
+- **Full List of Conditions** — * `no_building_tagged <tag name> [queued] [factionwide]` **2.0.4 Feature**: As explained in more detail in the prior section (TODO link) this checks that no building with this tag exists (lower levels of this building within the same settlement are not counted — [line 307](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L307)
+- **Full List of Conditions** — * `religion <religion name> <comparison operator (i.e. >=)> <number>` **2.0.4 Feature**: checks how much influence a religion has in this settlement. — [line 310](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L310)
+- **Full List of Conditions** — * `majority_religion <religion name>` **2.0.4 Feature**: checks if the religion is the majority (highest influence) religion in the settlement — [line 311](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L311)
+- **Full List of Conditions** — * `official_religion` <religion name> **2.0.4 Feature**: checks if the religion is the official religion in the settlement — [line 312](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L312)
+- **Full List of Conditions** — * **2.0.4 Feature**: All of the above can be used as capability requirements too - using the building_present/building_present_min_level for recruitment lines as will no longer cause a CTD when the player uses the right-click feature added in later versions of — [line 318](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L318)
+- **capability requirements** — * `trade_level_bonus` **2.0.4 Feature**: Affects land trade only (previously non-functional in original game) — [line 358](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L358)
+- **capability requirements** — * `recruits_morale_bonus` **2.0.4 Feature**: Increases morale of units recruited 1-4 (1-4) (previously non-functional in original game) — [line 378](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L378)
+- **capability requirements** — * `extra_recruitment_points [bonus]` - **NEW for RR** Allows you to give addional recuitment points to a settlment via a building modifier. You can define the bonus in terms of turns. — [line 427](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L427)
+- **capability requirements** — * `extra_construction_points [bonus]` - **NEW for RR** Allows you to give addional construction points to a settlment via a building modifier. You can define the bonus in terms of turns. — [line 428](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDB.md#L428)
+
+## [data_file_guides/EDU.md](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDU.md)
+
+- **Table Of Contents** — * [recruit_priority_offset (New for RR)](#recruit_priority_offset) — [line 36](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/EDU.md#L36)
+
+## [data_file_guides/descr_sm_resources.md](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/descr_sm_resources.md)
+
+- **Table Of Contents** — * [Scripting (New Feature)](#scripting-new-feature) — [line 8](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/descr_sm_resources.md#L8)
+- **Scripting (New Feature)** — ### Scripting (New Feature) — [line 80](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/data_file_guides/descr_sm_resources.md#L80)
+
+## [feature_guides/Battle_and_Campaign_Formulae.md](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/Battle_and_Campaign_Formulae.md)
+
+- **Distance To Capital Penalty** — Second we have the `capital distance multiplier` values inside the `descr_cultures.txt` file. This file allows you to define a different modifier per culture. This is a new feature in Rome Remastered. By default this value is set to `1`. — [line 299](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/Battle_and_Campaign_Formulae.md#L299)
+
+## [feature_guides/scripts/Scripts.md](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md)
+
+- **New Events** — However there are a few new events that have been added to improve modding control and support new features these include: — [line 58](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md#L58)
+- **New Events** — You can find out more details of all the new features on the [Scripts Events ](/documentation/feature_guides/scripts/Scripts_events.md) page. — [line 66](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md#L66)
+- **New conditions** — In total just over 50 new conditions have been added to the dictionary for the Remaster. The majority of these new commands are aimed to improve modding control of the game play and support new features the highlights include: — [line 71](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md#L71)
+- **New conditions** — You can find out more details of all the new features on the [Scripts Conditions ](/documentation/feature_guides/scripts/Scripts_conditions.md) page. — [line 98](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md#L98)
+- **New commands** — However there are a few new events that have been added to improve modding control and support new features these include: — [line 105](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md#L105)
+- **New commands** — You can find out more details of all the new features on the [Scripts Commands ](/documentation/feature_guides/scripts/Scripts_commands.md) page. — [line 139](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/Scripts.md#L139)
+

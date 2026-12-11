@@ -52,7 +52,9 @@ This public repo contains the build matrix and test framework only. The pack cat
 - build matrix for the current merged and specialized builds
 - evidence issue forms and privacy rules
 
-See [docs/FEATURE_SCOPE.md](docs/FEATURE_SCOPE.md) and [docs/FERAL_DOCS.md](docs/FERAL_DOCS.md).
+See [docs/FEATURE_SCOPE.md](docs/FEATURE_SCOPE.md), [docs/FERAL_DOCS.md](docs/FERAL_DOCS.md), and the [Feral feature/documentation index](docs/feral/feral_master_index.md).
+
+Feral’s documentation is public; the generated indexes below are convenience snapshots and link back to upstream.
 
 Known feature areas covered by private test packs include native prompts, religion changes, the merged 2022 senate paths and UI cards. Publicly reported results will still be summarised in [MATRIX.md](MATRIX.md).
 

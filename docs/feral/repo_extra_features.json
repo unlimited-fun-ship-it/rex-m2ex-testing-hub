@@ -1,0 +1,2486 @@
+{
+  "source": "FeralInteractive/romeremastered (root, example_mods, tools)",
+  "count": 310,
+  "features": [
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "New UX Features",
+      "file": "RomeRemastered204.md",
+      "line": 228,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L228"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "New full size info panels for units and buildings.",
+      "file": "RomeRemastered204.md",
+      "line": 230,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L230"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Add region names underneath settlement names in the campaign tags",
+      "file": "RomeRemastered204.md",
+      "line": 235,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L235"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Add population and public order to settlement captured screen",
+      "file": "RomeRemastered204.md",
+      "line": 243,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L243"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Add \"Previously Seen\" Fog Of War stage to the minimap.",
+      "file": "RomeRemastered204.md",
+      "line": 249,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L249"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Show religion percentage on the settlement icon tooltip",
+      "file": "RomeRemastered204.md",
+      "line": 255,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L255"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Let players see religion in non-owned settlements if they can also see population loyalty",
+      "file": "RomeRemastered204.md",
+      "line": 259,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L259"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Add tooltips specifying the rebel sub-type for characters and settlements.",
+      "file": "RomeRemastered204.md",
+      "line": 265,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L265"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Improvements to card order when grouping/ungrouping units",
+      "file": "RomeRemastered204.md",
+      "line": 273,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L273"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Minor fixes to avoid text clipping on some screens",
+      "file": "RomeRemastered204.md",
+      "line": 277,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L277"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Building Browser, Info Panels & Tooltips - Improved Requirements Information.",
+      "file": "RomeRemastered204.md",
+      "line": 283,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L283"
+    },
+    {
+      "category": "game",
+      "parent": "New UX Features",
+      "title": "Smaller Miscellaneous UX Improvements",
+      "file": "RomeRemastered204.md",
+      "line": 289,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L289"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "Factions",
+      "file": "RomeRemastered204.md",
+      "line": 300,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L300"
+    },
+    {
+      "category": "game",
+      "parent": "Factions",
+      "title": "Line of sight correctly disables when the Roman Civil War starts",
+      "file": "RomeRemastered204.md",
+      "line": 302,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L302"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "Religion",
+      "file": "RomeRemastered204.md",
+      "line": 305,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L305"
+    },
+    {
+      "category": "game",
+      "parent": "Religion",
+      "title": "Fixed issue with rebel settlements always being angry due to religion",
+      "file": "RomeRemastered204.md",
+      "line": 307,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L307"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "General Gameplay",
+      "file": "RomeRemastered204.md",
+      "line": 311,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L311"
+    },
+    {
+      "category": "game",
+      "parent": "General Gameplay",
+      "title": "Fix the trigger for Achievement 'My Trade Goods Bring all the Boys to the Yard'",
+      "file": "RomeRemastered204.md",
+      "line": 313,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L313"
+    },
+    {
+      "category": "game",
+      "parent": "General Gameplay",
+      "title": "Fix rebel merchants generating income for the settlement they are sitting in",
+      "file": "RomeRemastered204.md",
+      "line": 319,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L319"
+    },
+    {
+      "category": "game",
+      "parent": "General Gameplay",
+      "title": "Allow Assassins to queue up a move for next turn even if they have already conducted an action this turn.",
+      "file": "RomeRemastered204.md",
+      "line": 321,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L321"
+    },
+    {
+      "category": "game",
+      "parent": "General Gameplay",
+      "title": "Armies can no longer construct sap points if they physically cannot use them with their current units",
+      "file": "RomeRemastered204.md",
+      "line": 325,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L325"
+    },
+    {
+      "category": "game",
+      "parent": "General Gameplay",
+      "title": "Improve and simplify ram & chariot outlines and hitboxes",
+      "file": "RomeRemastered204.md",
+      "line": 327,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L327"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "Sound - Miscellaneous minor fixes and improvements",
+      "file": "RomeRemastered204.md",
+      "line": 329,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L329"
+    },
+    {
+      "category": "game",
+      "parent": "Sound - Miscellaneous minor fixes and improvements",
+      "title": "Duck audio if the battle is paused",
+      "file": "RomeRemastered204.md",
+      "line": 331,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L331"
+    },
+    {
+      "category": "game",
+      "parent": "Sound - Miscellaneous minor fixes and improvements",
+      "title": "Fix units saying 'orders completed' when they were given invalid orders",
+      "file": "RomeRemastered204.md",
+      "line": 333,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L333"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "New Campaign Features",
+      "file": "RomeRemastered204.md",
+      "line": 335,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L335"
+    },
+    {
+      "category": "game",
+      "parent": "New Campaign Features",
+      "title": "Support Multiple Family Trees & Other Improvements",
+      "file": "RomeRemastered204.md",
+      "line": 338,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L338"
+    },
+    {
+      "category": "game",
+      "parent": "New Campaign Features",
+      "title": "Prevent the AI from requesting a trade agreement with a faction they have an embargo with.",
+      "file": "RomeRemastered204.md",
+      "line": 349,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L349"
+    },
+    {
+      "category": "game",
+      "parent": "New Campaign Features",
+      "title": "Prevent being able to simultaneously declare a trade embargo and offer trade rights in the same diplomatic proposition",
+      "file": "RomeRemastered204.md",
+      "line": 351,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L351"
+    },
+    {
+      "category": "game",
+      "parent": "New Campaign Features",
+      "title": "Improve the chance of AI attacking forts especially when they are occupied in their own territory.",
+      "file": "RomeRemastered204.md",
+      "line": 353,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L353"
+    },
+    {
+      "category": "game",
+      "parent": "New Campaign Features",
+      "title": "Battle AI Enhancements",
+      "file": "RomeRemastered204.md",
+      "line": 359,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L359"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Improve placement of units in enclosed areas",
+      "file": "RomeRemastered204.md",
+      "line": 363,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L363"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Block invalid formations",
+      "file": "RomeRemastered204.md",
+      "line": 369,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L369"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Improve a number of aspects of wall pathing logic over original.",
+      "file": "RomeRemastered204.md",
+      "line": 373,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L373"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Pathing improvement when choosing first point on a path.",
+      "file": "RomeRemastered204.md",
+      "line": 390,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L390"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Tighten conditions for stopping a charge so units can close gaps better.",
+      "file": "RomeRemastered204.md",
+      "line": 392,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L392"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Fix and optimise grouping algorithm for wall units.",
+      "file": "RomeRemastered204.md",
+      "line": 401,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L401"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Add implementation of \"Hungarian Algorithm\" that solves the assignment problem.",
+      "file": "RomeRemastered204.md",
+      "line": 408,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L408"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Improve defensive AI for walls",
+      "file": "RomeRemastered204.md",
+      "line": 412,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L412"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Improve UI path logic for attacking siege towers.",
+      "file": "RomeRemastered204.md",
+      "line": 419,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L419"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Fix problems with climbing siege towers while being attacked.",
+      "file": "RomeRemastered204.md",
+      "line": 421,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L421"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Make AI more consistently aggressive.",
+      "file": "RomeRemastered204.md",
+      "line": 426,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L426"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Improve pathing for large units passing through gates.",
+      "file": "RomeRemastered204.md",
+      "line": 432,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L432"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Treat Cavalry that is getting further away as an invalid target for Infantry units.",
+      "file": "RomeRemastered204.md",
+      "line": 434,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L434"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Minor improvements to settlement layouts",
+      "file": "RomeRemastered204.md",
+      "line": 438,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L438"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Make defending AI artillery follow units.",
+      "file": "RomeRemastered204.md",
+      "line": 443,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L443"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Make AI more dynamic when defending the plaza.",
+      "file": "RomeRemastered204.md",
+      "line": 445,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L445"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "For cities with no walls, consider the city and the outside as the same area (improves AI behaviour in these situations).",
+      "file": "RomeRemastered204.md",
+      "line": 447,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L447"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Make units rotate to the correct direction when defending junctions.",
+      "file": "RomeRemastered204.md",
+      "line": 449,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L449"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Make soldiers move around rams when they run into them.",
+      "file": "RomeRemastered204.md",
+      "line": 451,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L451"
+    },
+    {
+      "category": "game",
+      "parent": "Battle AI Enhancements",
+      "title": "Improve behaviour of AI reinforcements",
+      "file": "RomeRemastered204.md",
+      "line": 453,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L453"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "Crash Fixes",
+      "file": "RomeRemastered204.md",
+      "line": 457,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L457"
+    },
+    {
+      "category": "game",
+      "parent": "Crash Fixes",
+      "title": "Fixed a number of the most reported crashes from crash reporter",
+      "file": "RomeRemastered204.md",
+      "line": 459,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L459"
+    },
+    {
+      "category": "game",
+      "parent": "New Game Features in 2.0.4",
+      "title": "Multiplayer Stability Improvements",
+      "file": "RomeRemastered204.md",
+      "line": 467,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L467"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "New UX Features",
+      "file": "RomeRemastered204.md",
+      "line": 474,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L474"
+    },
+    {
+      "category": "modding",
+      "parent": "New UX Features",
+      "title": "Better support for displaying negative capabilities in the UI",
+      "file": "RomeRemastered204.md",
+      "line": 476,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L476"
+    },
+    {
+      "category": "modding",
+      "parent": "Better support for displaying negative capabilities in the UI",
+      "title": "Enable support for negative values on various bonuses",
+      "file": "RomeRemastered204.md",
+      "line": 486,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L486"
+    },
+    {
+      "category": "modding",
+      "parent": "New UX Features",
+      "title": "Allow mods to specify custom loading screens per map / location",
+      "file": "RomeRemastered204.md",
+      "line": 499,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L499"
+    },
+    {
+      "category": "modding",
+      "parent": "New UX Features",
+      "title": "Allow hex values to be used in UX .pos files for font colours.",
+      "file": "RomeRemastered204.md",
+      "line": 529,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L529"
+    },
+    {
+      "category": "modding",
+      "parent": "New UX Features",
+      "title": "Building Browser, Info Panels & Tooltips - Rework item requirements to display conditional strings.",
+      "file": "RomeRemastered204.md",
+      "line": 535,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L535"
+    },
+    {
+      "category": "modding",
+      "parent": "New UX Features",
+      "title": "Smaller Miscellaneous UX Improvements",
+      "file": "RomeRemastered204.md",
+      "line": 549,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L549"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Factions",
+      "file": "RomeRemastered204.md",
+      "line": 555,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L555"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Factions have been updated to support virtually unlimited numbers of factions.",
+      "file": "RomeRemastered204.md",
+      "line": 557,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L557"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Support for multiple Super Factions",
+      "file": "RomeRemastered204.md",
+      "line": 563,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L563"
+    },
+    {
+      "category": "modding",
+      "parent": "Support for multiple Super Factions",
+      "title": "All super factions have their own line of sight",
+      "file": "RomeRemastered204.md",
+      "line": 565,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L565"
+    },
+    {
+      "category": "modding",
+      "parent": "Support for multiple Super Factions",
+      "title": "Senate AI now supports more than 3 child members",
+      "file": "RomeRemastered204.md",
+      "line": 569,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L569"
+    },
+    {
+      "category": "modding",
+      "parent": "Support for multiple Super Factions",
+      "title": "Allow options for super factions inside ```descr_strat``` data file.",
+      "file": "RomeRemastered204.md",
+      "line": 575,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L575"
+    },
+    {
+      "category": "modding",
+      "parent": "Support for multiple Super Factions",
+      "title": "Various minor improvements to super faction logic",
+      "file": "RomeRemastered204.md",
+      "line": 579,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L579"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Improvements to Shadow Factions & Loyalty",
+      "file": "RomeRemastered204.md",
+      "line": 585,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L585"
+    },
+    {
+      "category": "modding",
+      "parent": "Improvements to Shadow Factions & Loyalty",
+      "title": "Shadowed factions won't automatically shadow back",
+      "file": "RomeRemastered204.md",
+      "line": 587,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L587"
+    },
+    {
+      "category": "modding",
+      "parent": "Improvements to Shadow Factions & Loyalty",
+      "title": "Prevent shadow factions from stealing revolts while they're still alive",
+      "file": "RomeRemastered204.md",
+      "line": 594,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L594"
+    },
+    {
+      "category": "modding",
+      "parent": "Improvements to Shadow Factions & Loyalty",
+      "title": "Allow shadowed factions to have captain portraits",
+      "file": "RomeRemastered204.md",
+      "line": 598,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L598"
+    },
+    {
+      "category": "modding",
+      "parent": "Improvements to Shadow Factions & Loyalty",
+      "title": "Player factions can trigger shadow faction switchback",
+      "file": "RomeRemastered204.md",
+      "line": 602,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L602"
+    },
+    {
+      "category": "modding",
+      "parent": "Improvements to Shadow Factions & Loyalty",
+      "title": "Shadow faction resurrection has improved behaviour",
+      "file": "RomeRemastered204.md",
+      "line": 606,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L606"
+    },
+    {
+      "category": "modding",
+      "parent": "Improvements to Shadow Factions & Loyalty",
+      "title": "Shadow - Shadow Max Provinces Definition",
+      "file": "RomeRemastered204.md",
+      "line": 613,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L613"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Emergent Faction Improvements",
+      "file": "RomeRemastered204.md",
+      "line": 620,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L620"
+    },
+    {
+      "category": "modding",
+      "parent": "Emergent Faction Improvements",
+      "title": "All previously hard coded emergent factions are now moddable",
+      "file": "RomeRemastered204.md",
+      "line": 622,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L622"
+    },
+    {
+      "category": "modding",
+      "parent": "Emergent Faction Improvements",
+      "title": "All factions can now be emergent or re_emergent",
+      "file": "RomeRemastered204.md",
+      "line": 628,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L628"
+    },
+    {
+      "category": "modding",
+      "parent": "Emergent Faction Improvements",
+      "title": "Detailed control of emergent factions via new sub-script",
+      "file": "RomeRemastered204.md",
+      "line": 634,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L634"
+    },
+    {
+      "category": "modding",
+      "parent": "Emergent Faction Improvements",
+      "title": "Various minor improvements to Emergent Faction logic",
+      "file": "RomeRemastered204.md",
+      "line": 651,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L651"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Line of sight correctly disables when the Roman Civil War starts",
+      "file": "RomeRemastered204.md",
+      "line": 658,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L658"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Added Rebel portraits for roman rebels as mods might need it in certain circumstances.",
+      "file": "RomeRemastered204.md",
+      "line": 660,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L660"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Allow ```ai_do_not_attack_faction``` to target multiple factions",
+      "file": "RomeRemastered204.md",
+      "line": 664,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L664"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Make pirate and brigand spawn rates at 0 disable spawns",
+      "file": "RomeRemastered204.md",
+      "line": 669,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L669"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Allow rebel subfactions (as in, slave cosplay, not shadow factions) to have their own custom faction logos to match the banners.",
+      "file": "RomeRemastered204.md",
+      "line": 673,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L673"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Allow setting faction aggression levels in the `descr_strat`",
+      "file": "RomeRemastered204.md",
+      "line": 675,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L675"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Allow Slave faction to have a functioning family in mods",
+      "file": "RomeRemastered204.md",
+      "line": 680,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L680"
+    },
+    {
+      "category": "modding",
+      "parent": "Factions",
+      "title": "Various minor improvements to Faction behaviour",
+      "file": "RomeRemastered204.md",
+      "line": 684,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L684"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Culture",
+      "file": "RomeRemastered204.md",
+      "line": 692,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L692"
+    },
+    {
+      "category": "modding",
+      "parent": "Culture",
+      "title": "Culture has been updated to support virtually unlimited numbers of cultures.",
+      "file": "RomeRemastered204.md",
+      "line": 694,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L694"
+    },
+    {
+      "category": "modding",
+      "parent": "Culture",
+      "title": "Roman Faction AI Assists can now be controled via data files",
+      "file": "RomeRemastered204.md",
+      "line": 698,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L698"
+    },
+    {
+      "category": "modding",
+      "parent": "Culture",
+      "title": "A number of Settlement mechanics are now moddable",
+      "file": "RomeRemastered204.md",
+      "line": 702,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L702"
+    },
+    {
+      "category": "modding",
+      "parent": "Culture",
+      "title": "Enabled the ability specify which cultures are barbarian-like",
+      "file": "RomeRemastered204.md",
+      "line": 707,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L707"
+    },
+    {
+      "category": "modding",
+      "parent": "Culture",
+      "title": "Miscellaneous minor fixes and improvements",
+      "file": "RomeRemastered204.md",
+      "line": 711,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L711"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Religion",
+      "file": "RomeRemastered204.md",
+      "line": 720,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L720"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Religion has been updated to support virtually unlimited numbers of religions.",
+      "file": "RomeRemastered204.md",
+      "line": 722,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L722"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Religions can now specify a group",
+      "file": "RomeRemastered204.md",
+      "line": 724,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L724"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Religions can have different unrest multipliers against other religions",
+      "file": "RomeRemastered204.md",
+      "line": 726,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L726"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Define the amount of unrest relative to the settlement population",
+      "file": "RomeRemastered204.md",
+      "line": 730,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L730"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Changes to appropriate UX & data files to allow for extra religions",
+      "file": "RomeRemastered204.md",
+      "line": 734,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L734"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Support new religious conditions for buildings",
+      "file": "RomeRemastered204.md",
+      "line": 743,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L743"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Support new religious conversion logs for modders",
+      "file": "RomeRemastered204.md",
+      "line": 751,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L751"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Allow Traits & Followers to have more than one religious effect",
+      "file": "RomeRemastered204.md",
+      "line": 755,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L755"
+    },
+    {
+      "category": "modding",
+      "parent": "Religion",
+      "title": "Smaller Miscellaneous improvements",
+      "file": "RomeRemastered204.md",
+      "line": 759,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L759"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Buildings",
+      "file": "RomeRemastered204.md",
+      "line": 765,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L765"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Buildings have been updated to support virtually unlimited numbers of Buildings.",
+      "file": "RomeRemastered204.md",
+      "line": 767,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L767"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Allow `building_factions` condition to be used for upgrade lines",
+      "file": "RomeRemastered204.md",
+      "line": 771,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L771"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Allow grouping buildings in multiple groups of mutual exclusivity",
+      "file": "RomeRemastered204.md",
+      "line": 775,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L775"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "The `building_factions` condition now works for recruitment lines",
+      "file": "RomeRemastered204.md",
+      "line": 779,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L779"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Allow the building_factions condition to be used in the upgrades block",
+      "file": "RomeRemastered204.md",
+      "line": 783,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L783"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Add factionwide keyword to building condition resource checks",
+      "file": "RomeRemastered204.md",
+      "line": 787,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L787"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Support for new Religious based conditions",
+      "file": "RomeRemastered204.md",
+      "line": 800,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L800"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Add agent number limits for all agent types, modifiable through building effects",
+      "file": "RomeRemastered204.md",
+      "line": 808,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L808"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Added \"ai_destruction_hint\" option to building definitions",
+      "file": "RomeRemastered204.md",
+      "line": 824,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L824"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Remove limit of 32 effects per building level",
+      "file": "RomeRemastered204.md",
+      "line": 828,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L828"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Added `can_player_effect_this`",
+      "file": "RomeRemastered204.md",
+      "line": 830,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L830"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Remove the implicitly decided \"temple\" type, which prevented building other temples while one existed, and replace it with a system of tags and the `no_building_tagged` condition",
+      "file": "RomeRemastered204.md",
+      "line": 834,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L834"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Allow specifying `factionwide` condition to check across the entire faction",
+      "file": "RomeRemastered204.md",
+      "line": 839,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L839"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Make unit availability restrictions in building definitions file implicit",
+      "file": "RomeRemastered204.md",
+      "line": 847,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L847"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Add scripting conditions for checking diplomacy status between two factions",
+      "file": "RomeRemastered204.md",
+      "line": 851,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L851"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Make CAPABILITY_TRADE_FLEET moddable",
+      "file": "RomeRemastered204.md",
+      "line": 869,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L869"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Allow using the \"capability\" settlement condition on capabilities and recruitment",
+      "file": "RomeRemastered204.md",
+      "line": 873,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L873"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Add the ability to specify custom strings in building capabilities",
+      "file": "RomeRemastered204.md",
+      "line": 877,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L877"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Allow specifying building slot guards using tags",
+      "file": "RomeRemastered204.md",
+      "line": 884,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L884"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Support 'building_factions' condition for recruitment options",
+      "file": "RomeRemastered204.md",
+      "line": 889,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L889"
+    },
+    {
+      "category": "modding",
+      "parent": "Buildings",
+      "title": "Miscellaneous minor fixes and improvements",
+      "file": "RomeRemastered204.md",
+      "line": 895,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L895"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Combat_Vs effects are now fully moddable",
+      "file": "RomeRemastered204.md",
+      "line": 900,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L900"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "New Traits and Follower Features",
+      "file": "RomeRemastered204.md",
+      "line": 920,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L920"
+    },
+    {
+      "category": "modding",
+      "parent": "New Traits and Follower Features",
+      "title": "New Religious Abilities",
+      "file": "RomeRemastered204.md",
+      "line": 922,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L922"
+    },
+    {
+      "category": "modding",
+      "parent": "New Traits and Follower Features",
+      "title": "Improved Culture support",
+      "file": "RomeRemastered204.md",
+      "line": 927,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L927"
+    },
+    {
+      "category": "modding",
+      "parent": "New Traits and Follower Features",
+      "title": "Add `MaxAllowed` variable to traits",
+      "file": "RomeRemastered204.md",
+      "line": 931,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L931"
+    },
+    {
+      "category": "modding",
+      "parent": "New Traits and Follower Features",
+      "title": "Add `Inherit_chance` to traits to allow them to be inherited by a character's children",
+      "file": "RomeRemastered204.md",
+      "line": 937,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L937"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "General Gameplay",
+      "file": "RomeRemastered204.md",
+      "line": 955,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L955"
+    },
+    {
+      "category": "modding",
+      "parent": "General Gameplay",
+      "title": "Add `extremely_hardy` attribute option to units",
+      "file": "RomeRemastered204.md",
+      "line": 957,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L957"
+    },
+    {
+      "category": "modding",
+      "parent": "General Gameplay",
+      "title": "Add unit specific move speeds",
+      "file": "RomeRemastered204.md",
+      "line": 959,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L959"
+    },
+    {
+      "category": "modding",
+      "parent": "General Gameplay",
+      "title": "LOD rendering distance of mounts respects DMB defaults",
+      "file": "RomeRemastered204.md",
+      "line": 963,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L963"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Sound - Miscellaneous minor fixes and improvements",
+      "file": "RomeRemastered204.md",
+      "line": 965,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L965"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "New Campaign Features",
+      "file": "RomeRemastered204.md",
+      "line": 973,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L973"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "New Settlement Features",
+      "file": "RomeRemastered204.md",
+      "line": 975,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L975"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Squalor & Distance From Capital penalties are now moddable",
+      "file": "RomeRemastered204.md",
+      "line": 977,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L977"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Minimum & Upgrade Population levels are now moddable",
+      "file": "RomeRemastered204.md",
+      "line": 981,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L981"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Make major events completely moddable (i.e. Marion Reforms)",
+      "file": "RomeRemastered204.md",
+      "line": 985,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L985"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Religious unrest penalties can now be modded (per religion)",
+      "file": "RomeRemastered204.md",
+      "line": 1000,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1000"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Override the default religion of a settlement",
+      "file": "RomeRemastered204.md",
+      "line": 1004,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1004"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Support for per settlement custom models on the Campaign Map",
+      "file": "RomeRemastered204.md",
+      "line": 1008,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1008"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Allow settlement name to be used as a character surname",
+      "file": "RomeRemastered204.md",
+      "line": 1012,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1012"
+    },
+    {
+      "category": "modding",
+      "parent": "New Settlement Features",
+      "title": "Allow use of settlement loyalty/public order as a multiplier to region income",
+      "file": "RomeRemastered204.md",
+      "line": 1016,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1016"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Add Ambient Models on Campaign Map",
+      "file": "RomeRemastered204.md",
+      "line": 1023,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1023"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Allow defining of specific brigand and pirate factions per region",
+      "file": "RomeRemastered204.md",
+      "line": 1031,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1031"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Option to have Opaque Fog Of War in mods (hides undiscovered areas completely)",
+      "file": "RomeRemastered204.md",
+      "line": 1038,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1038"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Allow overlapping mercenary pools",
+      "file": "RomeRemastered204.md",
+      "line": 1046,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1046"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Customise unit movement multipliers on the campaign map",
+      "file": "RomeRemastered204.md",
+      "line": 1050,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1050"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Fort plans are now consistent",
+      "file": "RomeRemastered204.md",
+      "line": 1057,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1057"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Add support for unit-specific AI recruitment bias using `recruit_priority_offset`",
+      "file": "RomeRemastered204.md",
+      "line": 1061,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1061"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "Removed 32 variation cap on AI Personalities",
+      "file": "RomeRemastered204.md",
+      "line": 1073,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1073"
+    },
+    {
+      "category": "modding",
+      "parent": "New Campaign Features",
+      "title": "New Battle Features",
+      "file": "RomeRemastered204.md",
+      "line": 1081,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1081"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Allow aspects of Battle AI to be moddable via data files",
+      "file": "RomeRemastered204.md",
+      "line": 1083,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1083"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Increase maximum number of officers",
+      "file": "RomeRemastered204.md",
+      "line": 1091,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1091"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Add the ability to vary unit models including based on armour and weapon levels",
+      "file": "RomeRemastered204.md",
+      "line": 1096,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1096"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Implement Field Of View slider for the Remastered and Classic camera modes",
+      "file": "RomeRemastered204.md",
+      "line": 1108,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1108"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Allow setting tattoo_colour per faction",
+      "file": "RomeRemastered204.md",
+      "line": 1112,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1112"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Additional Battle Map Sky modding options",
+      "file": "RomeRemastered204.md",
+      "line": 1124,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1124"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Allow Mods to control when torches and night lighting is triggered",
+      "file": "RomeRemastered204.md",
+      "line": 1128,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1128"
+    },
+    {
+      "category": "modding",
+      "parent": "New Battle Features",
+      "title": "Add a flag for globally disabling friendly fire",
+      "file": "RomeRemastered204.md",
+      "line": 1135,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1135"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Enhanced Tweaks Mode - Expose Game Engine Settings For Mods",
+      "file": "RomeRemastered204.md",
+      "line": 1144,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1144"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Save Games Record Enabled Mods",
+      "file": "RomeRemastered204.md",
+      "line": 1163,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1163"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Refactored Name Lists for better modding control",
+      "file": "RomeRemastered204.md",
+      "line": 1177,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1177"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Logging Features",
+      "file": "RomeRemastered204.md",
+      "line": 1191,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1191"
+    },
+    {
+      "category": "modding",
+      "parent": "Logging Features",
+      "title": "New logging mode launch options",
+      "file": "RomeRemastered204.md",
+      "line": 1193,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1193"
+    },
+    {
+      "category": "modding",
+      "parent": "New logging mode launch options",
+      "title": "Include per settlement religious conversion information",
+      "file": "RomeRemastered204.md",
+      "line": 1197,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1197"
+    },
+    {
+      "category": "modding",
+      "parent": "New logging mode launch options",
+      "title": "Include Model Mismatches",
+      "file": "RomeRemastered204.md",
+      "line": 1203,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1203"
+    },
+    {
+      "category": "modding",
+      "parent": "New logging mode launch options",
+      "title": "Include verbose skeleton & animation pack logs",
+      "file": "RomeRemastered204.md",
+      "line": 1207,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1207"
+    },
+    {
+      "category": "modding",
+      "parent": "Logging Features",
+      "title": "Improved error logging for invalid names",
+      "file": "RomeRemastered204.md",
+      "line": 1211,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1211"
+    },
+    {
+      "category": "modding",
+      "parent": "Logging Features",
+      "title": "Increased information for descr_strat file loading",
+      "file": "RomeRemastered204.md",
+      "line": 1215,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1215"
+    },
+    {
+      "category": "modding",
+      "parent": "Logging Features",
+      "title": "Enable Campaign AI logging",
+      "file": "RomeRemastered204.md",
+      "line": 1219,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1219"
+    },
+    {
+      "category": "modding",
+      "parent": "Logging Features",
+      "title": "Miscellaneous formating & minor information improvements",
+      "file": "RomeRemastered204.md",
+      "line": 1259,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1259"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Scripting Features",
+      "file": "RomeRemastered204.md",
+      "line": 1281,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1281"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add ```go_to_char``` command for Campaign.",
+      "file": "RomeRemastered204.md",
+      "line": 1285,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1285"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add ```go_to_capital`` command for Campaign.",
+      "file": "RomeRemastered204.md",
+      "line": 1289,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1289"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add scripting command to alter a region's religious profile",
+      "file": "RomeRemastered204.md",
+      "line": 1293,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1293"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Removed unit limits ```create_unit``` command (was 5 in original game)",
+      "file": "RomeRemastered204.md",
+      "line": 1297,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1297"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Added ```destroy_unit``` and ```swap_unit``` to scripting and romeshell.",
+      "file": "RomeRemastered204.md",
+      "line": 1301,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1301"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Added commands for setting the Faction Leader and Heir.",
+      "file": "RomeRemastered204.md",
+      "line": 1307,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1307"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Allow a faction to be passed into `capture_settlement`",
+      "file": "RomeRemastered204.md",
+      "line": 1313,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1313"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add ```HasOffice``` command",
+      "file": "RomeRemastered204.md",
+      "line": 1317,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1317"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add ```MajorEventActive``` command",
+      "file": "RomeRemastered204.md",
+      "line": 1321,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1321"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add ```change_character_faction``` to move a name character to another faction.",
+      "file": "RomeRemastered204.md",
+      "line": 1325,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1325"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add a new event `start_turn` trigger for the start of a round.",
+      "file": "RomeRemastered204.md",
+      "line": 1329,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1329"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add a new event `FactionDestroyed` trigger for when a faction is destroyed",
+      "file": "RomeRemastered204.md",
+      "line": 1333,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1333"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Enabled `diplomatic_stance`",
+      "file": "RomeRemastered204.md",
+      "line": 1344,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1344"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Enabled ```faction``` command",
+      "file": "RomeRemastered204.md",
+      "line": 1350,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1350"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Added give_everything Command",
+      "file": "RomeRemastered204.md",
+      "line": 1354,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1354"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Support Local scope access for a number of script and console commands",
+      "file": "RomeRemastered204.md",
+      "line": 1358,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1358"
+    },
+    {
+      "category": "modding",
+      "parent": "Support Local scope access for a number of script and console commands",
+      "title": "Console commands that support local scope:",
+      "file": "RomeRemastered204.md",
+      "line": 1367,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1367"
+    },
+    {
+      "category": "modding",
+      "parent": "Support Local scope access for a number of script and console commands",
+      "title": "Script commands that support local scope:",
+      "file": "RomeRemastered204.md",
+      "line": 1410,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1410"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add commands for adding and extracting counters from local scopes",
+      "file": "RomeRemastered204.md",
+      "line": 1432,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1432"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Added support for mods adding their own income/expenditures",
+      "file": "RomeRemastered204.md",
+      "line": 1444,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1444"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Allow `set_counter` to use another counter instead of a constant value and add `counter_operation` command",
+      "file": "RomeRemastered204.md",
+      "line": 1474,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1474"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add scripting conditions for checking diplomacy status between two factions",
+      "file": "RomeRemastered204.md",
+      "line": 1487,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1487"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Allow `I_CompareCounter` to compare two counters, instead of just one counter against one constant",
+      "file": "RomeRemastered204.md",
+      "line": 1499,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1499"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Add \"break\" command to exit scopes",
+      "file": "RomeRemastered204.md",
+      "line": 1501,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1501"
+    },
+    {
+      "category": "modding",
+      "parent": "Scripting Features",
+      "title": "Additional Miscellaneous Improvements",
+      "file": "RomeRemastered204.md",
+      "line": 1505,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1505"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "RomeShell Features",
+      "file": "RomeRemastered204.md",
+      "line": 1522,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1522"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Add support for pasting clipboard into RomeShell",
+      "file": "RomeRemastered204.md",
+      "line": 1524,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1524"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Display whether achievements are enabled or not in RomeShell (and if disabled, why)",
+      "file": "RomeRemastered204.md",
+      "line": 1528,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1528"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Add the ability to middle mouse scroll RomeShell while its in focus.",
+      "file": "RomeRemastered204.md",
+      "line": 1530,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1530"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Add `verify_building_units` to check for duplicate units in buildings",
+      "file": "RomeRemastered204.md",
+      "line": 1532,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1532"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Added a number of previous scripting only commands to RomeShell",
+      "file": "RomeRemastered204.md",
+      "line": 1534,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1534"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Auto generate documentation for RomeShell commands in preferences folder",
+      "file": "RomeRemastered204.md",
+      "line": 1538,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1538"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Fixed transitioning between previous commands",
+      "file": "RomeRemastered204.md",
+      "line": 1544,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1544"
+    },
+    {
+      "category": "modding",
+      "parent": "RomeShell Features",
+      "title": "Can use this instead of using settlement or character names",
+      "file": "RomeRemastered204.md",
+      "line": 1548,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1548"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Fixed issues loading specific assets from mod folders",
+      "file": "RomeRemastered204.md",
+      "line": 1559,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1559"
+    },
+    {
+      "category": "modding",
+      "parent": "New Modding Specific Features in 2.0.4",
+      "title": "Crash Fixes",
+      "file": "RomeRemastered204.md",
+      "line": 1572,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1572"
+    },
+    {
+      "category": "modding",
+      "parent": "Crash Fixes",
+      "title": "Cloned Characters CTD from original game is fixed",
+      "file": "RomeRemastered204.md",
+      "line": 1574,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204.md#L1574"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Custom Campaigns",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 46,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L46"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Combined Features Mode",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 50,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L50"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Disable Rebel merchants",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 54,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L54"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Reputational and Faction Relationships",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 58,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L58"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Scripting - Expanded functionality and support for running in background",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 62,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L62"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Expanded Logging",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 66,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L66"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "New Unit Abilities (EDU)",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 70,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L70"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "New Building Abilities (EDB)",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 80,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L80"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Moddable Graphics Settings",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 89,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L89"
+    },
+    {
+      "category": "feature",
+      "parent": "Moddable Graphics Settings",
+      "title": "Graphics Options",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 93,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L93"
+    },
+    {
+      "category": "feature",
+      "parent": "Moddable Graphics Settings",
+      "title": "Tone Map Definitions",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 96,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L96"
+    },
+    {
+      "category": "feature",
+      "parent": "Moddable Graphics Settings",
+      "title": "Grass settings",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 99,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L99"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "AI Personalities",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 103,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L103"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Portait Matching Visuals",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 106,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L106"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "String overrides",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 109,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L109"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Classic Remaster Ruleset Toggles",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 113,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L113"
+    },
+    {
+      "category": "feature",
+      "parent": "New Features",
+      "title": "Scripting",
+      "file": "RomeRemasteredDifferences.md",
+      "line": 116,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemasteredDifferences.md#L116"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "data_controlled_features.json",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 73,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L73"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "data_controlled_variables.json",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 79,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L79"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_battle_ai_personalities.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 83,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L83"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_diplomacy_comments.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 89,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L89"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_namelists.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 107,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L107"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_sm_ambient_objects.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 129,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L129"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_sm_faction_logos.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 135,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L135"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_sm_icon_models.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 139,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L139"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "descr_sm_major_events.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 143,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L143"
+    },
+    {
+      "category": "new_file",
+      "parent": "descr_sm_major_events.txt",
+      "title": "major_event_scripts",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 209,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L209"
+    },
+    {
+      "category": "new_file",
+      "parent": "major_event_scripts",
+      "title": "marian_reforms_trigger.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 213,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L213"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "feral_descr_movement_multipliers.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 232,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L232"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "feral_descr_truesky.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 234,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L234"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "major_events.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 236,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L236"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "ui folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 246,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L246"
+    },
+    {
+      "category": "new_file",
+      "parent": "ui folder",
+      "title": "building_icons",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 250,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L250"
+    },
+    {
+      "category": "new_file",
+      "parent": "ui folder",
+      "title": "buttons",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 256,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L256"
+    },
+    {
+      "category": "new_file",
+      "parent": "ui folder",
+      "title": "faction_icons",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 262,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L262"
+    },
+    {
+      "category": "new_file",
+      "parent": "New Files added",
+      "title": "ui_overrides folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 268,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L268"
+    },
+    {
+      "category": "new_file",
+      "parent": "ui_overrides folder",
+      "title": "ui_overrides - menu folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 276,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L276"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_cultures.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 283,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L283"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_event_enums.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 297,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L297"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_event_images.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 309,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L309"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_font_db.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 313,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L313"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_model_battle.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 326,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L326"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_model_mount.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 333,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L333"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_namelists.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 337,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L337"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_senate.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 341,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L341"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_settlement_plan.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 347,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L347"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_sm_factions.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 376,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L376"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_standards.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 399,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L399"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "descr_time_of_day.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 403,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L403"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "export_descr_buildings.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 420,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L420"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "export_descr_character_traits.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 428,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L428"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "export_descr_unit.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 432,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L432"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "items folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 439,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L439"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "models_building folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 443,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L443"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "models_engine folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 447,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L447"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "settlement_plans folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 451,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L451"
+    },
+    {
+      "category": "modified_file",
+      "parent": "settlement_plans folder",
+      "title": "Custom Campaign Map models (settlements and ports)",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 454,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L454"
+    },
+    {
+      "category": "modified_file",
+      "parent": "settlement_plans folder",
+      "title": "Updated Ground & Street Plans",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 531,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L531"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "sounds folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 539,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L539"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "string_overrides",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 546,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L546"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "terrain folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 550,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L550"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "text folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 554,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L554"
+    },
+    {
+      "category": "modified_file",
+      "parent": "text folder",
+      "title": "event_titles.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 558,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L558"
+    },
+    {
+      "category": "modified_file",
+      "parent": "text folder",
+      "title": "expanded_bi.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 564,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L564"
+    },
+    {
+      "category": "modified_file",
+      "parent": "text folder",
+      "title": "quotes.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 586,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L586"
+    },
+    {
+      "category": "modified_file",
+      "parent": "text folder",
+      "title": "strat.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 590,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L590"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "toggles",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 595,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L595"
+    },
+    {
+      "category": "modified_file",
+      "parent": "toggles",
+      "title": "battle.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 599,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L599"
+    },
+    {
+      "category": "modified_file",
+      "parent": "toggles",
+      "title": "campaign.txt",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 603,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L603"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "ui_overrides folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 607,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L607"
+    },
+    {
+      "category": "modified_file",
+      "parent": "Files Modified",
+      "title": "world folder",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 626,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L626"
+    },
+    {
+      "category": "modified_file",
+      "parent": "world folder",
+      "title": "custom battles",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 630,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L630"
+    },
+    {
+      "category": "modified_file",
+      "parent": "world folder",
+      "title": "camapaign",
+      "file": "RomeRemastered204FileChanges.md",
+      "line": 634,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/RomeRemastered204FileChanges.md#L634"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Adding Factions",
+      "file": "example_mods/ExampleMods.md",
+      "line": 27,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L27"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Adding Religions",
+      "file": "example_mods/ExampleMods.md",
+      "line": 42,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L42"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Unit Variation",
+      "file": "example_mods/ExampleMods.md",
+      "line": 67,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L67"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Display an interactable message via scripting",
+      "file": "example_mods/ExampleMods.md",
+      "line": 77,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L77"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Disable Region Names On Settlement Tags (Campaign Map)",
+      "file": "example_mods/ExampleMods.md",
+      "line": 89,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L89"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Med 2 Style Opaque FoW",
+      "file": "example_mods/ExampleMods.md",
+      "line": 99,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L99"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Decorative Resources",
+      "file": "example_mods/ExampleMods.md",
+      "line": 110,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L110"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Enhanced Tweaks",
+      "file": "example_mods/ExampleMods.md",
+      "line": 120,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L120"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Units With Multiple Requirements",
+      "file": "example_mods/ExampleMods.md",
+      "line": 136,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L136"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Super Factions with extra members and offices.",
+      "file": "example_mods/ExampleMods.md",
+      "line": 148,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L148"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Unit Attributes - New RR Attributes",
+      "file": "example_mods/ExampleMods.md",
+      "line": 171,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L171"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "New Limit of 9 Officers",
+      "file": "example_mods/ExampleMods.md",
+      "line": 187,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L187"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Night Torches Anytime",
+      "file": "example_mods/ExampleMods.md",
+      "line": 196,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L196"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Factionwide Building Checks",
+      "file": "example_mods/ExampleMods.md",
+      "line": 213,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L213"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Use'building_factions' condition for recruitment lines",
+      "file": "example_mods/ExampleMods.md",
+      "line": 223,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L223"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "UI Mod Example - Replacing Unit Info with large panel from Campaign",
+      "file": "example_mods/ExampleMods.md",
+      "line": 239,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L239"
+    },
+    {
+      "category": "example",
+      "parent": "Table Of Contents",
+      "title": "Localisation Example",
+      "file": "example_mods/ExampleMods.md",
+      "line": 249,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/example_mods/ExampleMods.md#L249"
+    },
+    {
+      "category": "tool",
+      "parent": "",
+      "title": "AudioPacker - Commandline options to unpack & pack audio data",
+      "file": "tools/AudioPacker/AudioPacker.md",
+      "line": 1,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/tools/AudioPacker/AudioPacker.md#L1"
+    },
+    {
+      "category": "tool",
+      "parent": "",
+      "title": "Campaign Map Tool - Mesh Generation",
+      "file": "tools/CampaignMapTool/CampaignMapTool.md",
+      "line": 1,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/tools/CampaignMapTool/CampaignMapTool.md#L1"
+    },
+    {
+      "category": "tool",
+      "parent": "",
+      "title": "casconv.exe - Tool for packing cas files",
+      "file": "tools/CasPacker/casconv.md",
+      "line": 1,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/tools/CasPacker/casconv.md#L1"
+    },
+    {
+      "category": "tool",
+      "parent": "",
+      "title": "RSD (Un)Packer - Tool for packing/unpacking UI textures to and from raw files",
+      "file": "tools/RSDPacker/rsd_packer.md",
+      "line": 1,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/tools/RSDPacker/rsd_packer.md#L1"
+    },
+    {
+      "category": "tool",
+      "parent": "",
+      "title": "skelconverter.py - Convert from original to remastered format",
+      "file": "tools/SkeletonConverter/SkeletonConverter.md",
+      "line": 1,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/tools/SkeletonConverter/SkeletonConverter.md#L1"
+    },
+    {
+      "category": "tool",
+      "parent": "",
+      "title": "unpack_characters - Extract .cas files from packed game data",
+      "file": "tools/unpack_characters/unpack_characters.md",
+      "line": 1,
+      "url": "https://github.com/FeralInteractive/romeremastered/blob/main/tools/unpack_characters/unpack_characters.md#L1"
+    }
+  ]
+}
