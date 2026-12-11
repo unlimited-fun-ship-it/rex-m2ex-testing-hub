@@ -1,7 +1,7 @@
 # RR scripting gap report
 
 Branch: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/wt-scripting-latest`  
-Commit: `236f356d4a40`  
+Commit: `784fe39afdb7`  
 Engine: rtw  
 Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentation/feature_guides/scripts`
 
@@ -21,7 +21,7 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 - Missing: 0
 - Source-only: 31
 
-**48 parser-compatible no-op compatibility stubs are included in source; they parse but do not implement the underlying UI behaviour yet.**
+**47 parser-compatible no-op compatibility stubs are included in source; they parse but do not implement the underlying UI behaviour yet.**
 
 ### Missing
 
@@ -32,32 +32,32 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 
 - `abs_counter` — src/game_rtw/script_semantics.cpp:2732
 - `add_counter` — src/game_rtw/script_semantics.cpp:2383
-- `add_random_money` — src/game_rtw/script_campaign.cpp:1608
-- `change_battle_model` — src/game_rtw/script_campaign.cpp:1897
+- `add_random_money` — src/game_rtw/script_campaign.cpp:1610
+- `change_battle_model` — src/game_rtw/script_campaign.cpp:1899
 - `clamp_counter` — src/game_rtw/script_semantics.cpp:2679
 - `close_scroll` — src/game_rtw/script_semantics.cpp:1394
-- `cull_faction` — src/game_rtw/script_campaign.cpp:475
+- `cull_faction` — src/game_rtw/script_campaign.cpp:477
 - `deselect_unit` — src/game_rtw/script_battle.cpp:3616
 - `game_quit` — src/game_rtw/script_battle.cpp:3429
 - `get_counter` — src/game_rtw/script_semantics.cpp:2779
-- `give_settlement` — src/game_rtw/script_campaign.cpp:323
-- `historic_event` — src/game_rtw/script_campaign.cpp:1668
+- `give_settlement` — src/game_rtw/script_campaign.cpp:325
+- `historic_event` — src/game_rtw/script_campaign.cpp:1670
 - `I_AdvisorSpeechPlaying` — src/game_rtw/ui/ui_advisor.cpp:61
 - `I_CompareCounter` — src/game_rtw/script_semantics.cpp:3053
 - `I_SoundPlaying` — src/game_rtw/script_sound.cpp:275
 - `I_TimerElapsed` — src/game_rtw/script_semantics.cpp:3649
-- `inc_event_counter` — src/game_rtw/script_campaign.cpp:1849
-- `rename_faction` — src/game_rtw/script_campaign.cpp:216
-- `rename_region` — src/game_rtw/script_campaign.cpp:720
-- `rename_settlement` — src/game_rtw/script_campaign.cpp:593
+- `inc_event_counter` — src/game_rtw/script_campaign.cpp:1851
+- `rename_faction` — src/game_rtw/script_campaign.cpp:218
+- `rename_region` — src/game_rtw/script_campaign.cpp:722
+- `rename_settlement` — src/game_rtw/script_campaign.cpp:595
 - `reveal_area` — src/game_rtw/script_ui.cpp:734
 - `reveal_radius` — src/game_rtw/script_ui.cpp:809
 - `reveal_region` — src/game_rtw/script_ui.cpp:670
 - `select_unit` — src/game_rtw/script_battle.cpp:3572
 - `set` — src/game_rtw/script_semantics.cpp:2569
-- `set_ai_personality` — src/game_rtw/script_campaign.cpp:275
-- `set_event_counter` — src/game_rtw/script_campaign.cpp:1795
-- `spawn_army` — src/game_rtw/script_campaign.cpp:1230
+- `set_ai_personality` — src/game_rtw/script_campaign.cpp:277
+- `set_event_counter` — src/game_rtw/script_campaign.cpp:1797
+- `spawn_army` — src/game_rtw/script_campaign.cpp:1232
 - `wait_monitors` — src/game_rtw/script_semantics.cpp:2228
 - `while_fast` — src/game_rtw/script_semantics.cpp:1923
 - `while_yield` — src/game_rtw/script_semantics.cpp:1885

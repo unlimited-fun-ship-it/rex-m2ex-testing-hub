@@ -1,6 +1,6 @@
 {
   "branch": "/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/wt-scripting-latest",
-  "branch_commit": "236f356d4a40",
+  "branch_commit": "784fe39afdb7",
   "engine": "rtw",
   "docs": "/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentation/feature_guides/scripts",
   "categories": {
@@ -24,12 +24,12 @@
         {
           "name": "add_random_money",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 1608
+          "line": 1610
         },
         {
           "name": "change_battle_model",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 1897
+          "line": 1899
         },
         {
           "name": "clamp_counter",
@@ -44,7 +44,7 @@
         {
           "name": "cull_faction",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 475
+          "line": 477
         },
         {
           "name": "deselect_unit",
@@ -64,12 +64,12 @@
         {
           "name": "give_settlement",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 323
+          "line": 325
         },
         {
           "name": "historic_event",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 1668
+          "line": 1670
         },
         {
           "name": "I_AdvisorSpeechPlaying",
@@ -94,22 +94,22 @@
         {
           "name": "inc_event_counter",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 1849
+          "line": 1851
         },
         {
           "name": "rename_faction",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 216
+          "line": 218
         },
         {
           "name": "rename_region",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 720
+          "line": 722
         },
         {
           "name": "rename_settlement",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 593
+          "line": 595
         },
         {
           "name": "reveal_area",
@@ -139,17 +139,17 @@
         {
           "name": "set_ai_personality",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 275
+          "line": 277
         },
         {
           "name": "set_event_counter",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 1795
+          "line": 1797
         },
         {
           "name": "spawn_army",
           "file": "src/game_rtw/script_campaign.cpp",
-          "line": 1230
+          "line": 1232
         },
         {
           "name": "wait_monitors",
@@ -167,7 +167,7 @@
           "line": 1885
         }
       ],
-      "stub_count": 48,
+      "stub_count": 47,
       "stubs": [
         "advance_completed_tasks",
         "block_unit_selection",
@@ -194,7 +194,6 @@
         "enable_unit_voices",
         "end_benchmark",
         "force_deselect_trigger",
-        "force_diplomacy",
         "force_settlement_tab",
         "open_siege_scroll",
         "open_stop_tutorial_confirmation_dialog",
