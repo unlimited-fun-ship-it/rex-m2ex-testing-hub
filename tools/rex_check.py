@@ -44,10 +44,16 @@ def load_matrix(path: str | None, offline: bool) -> tuple[dict, str]:
 
 def find_engine_files(game_dir: Path) -> list[tuple[str, Path]]:
     found: list[tuple[str, Path]] = []
-    for name, engine in (("REX.exe", "rex"), ("M2EX.exe", "m2ex"), ("medieval2.exe", "m2ex")):
-        p = game_dir / name
-        if p.is_file():
-            found.append((engine, p))
+    rex = game_dir / "REX.exe"
+    if rex.is_file():
+        found.append(("rex", rex))
+    m2ex = game_dir / "M2EX.exe"
+    medieval = game_dir / "medieval2.exe"
+    if m2ex.is_file():
+        found.append(("m2ex", m2ex))
+    elif medieval.is_file():
+        # Some distributions name the M2 engine after the original exe.
+        found.append(("m2ex", medieval))
     return found
 
 
