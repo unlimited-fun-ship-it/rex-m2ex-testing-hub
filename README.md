@@ -15,11 +15,17 @@ This is a personal testing surface. It does not publish official engine releases
 
 This public repo holds the framework only. Test packs are kept in a private repository and are shared with individual testers, not published here.
 
-1. Install Python 3.10+.
+1. Use the prebuilt `tools/bin/rex_testhub.exe` (or Python 3.10+).
 2. Run:
 
+```text
+rex_testhub.exe check --game-dir "C:/Program Files (x86)/Steam/steamapps/common/Rome Total War Gold"
+```
+
+Python fallback:
+
 ```bash
-python tools/rex_check.py --game-dir "C:/Program Files (x86)/Steam/steamapps/common/Rome Total War Gold"
+python tools/rex_check.py --game-dir "<game folder>"
 ```
 
 The checker prints:
