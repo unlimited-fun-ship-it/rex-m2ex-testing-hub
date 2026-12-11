@@ -25,6 +25,8 @@ MD_FILES = {
     'condition': 'Scripts_conditions.md',
     'event': 'Scripts_events.md',
 }
+STUB_COMMANDS = set('''advance_completed_tasks block_unit_selection box_drag_selection clear_restrict_battle_movement clear_restrict_strat_movement clear_strat_selection_unblocker close_news_panel control_feral_anim disable_agent_hub disable_agent_hub_all disable_diplomacy_ui disable_move_retinue disable_move_retinue_all disable_pause_shortcut_in_campaign disable_popups disable_specific_shortcut e_select_unit enable_agent_hub enable_agent_hub_all enable_diplomacy_voices enable_move_retinue enable_move_retinue_all enable_unit_voices end_benchmark force_deselect_trigger force_diplomacy force_settlement_tab open_siege_scroll open_stop_tutorial_confirmation_dialog point_at_agent_hub point_at_diplomacy_offer point_at_move_retinue point_at_strat_position_alt restrict_battle_movement restrict_strat_movement set_advice_page set_all_ao_visible set_ao_visible set_marriage_allowed show_annotations show_building_info start_benchmark strat_selection_unblocker toggle_minimap trigger_marriage_proposal ui_card_selection_lock ui_indicator ui_indicator_remove'''.split())
+
 GITHUB = 'https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/'
 
 def read_lines(p: Path):
@@ -104,7 +106,7 @@ def extract_source(branch: Path, engine: str):
     if engine in ('m2','both'): roots.append(branch/'src'/'game')
     cats=defaultdict(dict); extra=defaultdict(list)
     macro_re=re.compile(r'DEFINE_(COMMAND|CONDITION|EVENT)_DOCUMENTATION_DEMON\s*\([^,]*,\s*(?:/\*[^*]*\*/\s*)?"([^"]+)"',re.S)
-    token_re=re.compile(r'(?:\bTOKEN\s+\w+\s*|\bs_token\w*\s*)\(\s*"([^"]+)"')
+    token_re=re.compile(r'(?:\b(?:TOKEN|EVENT_TRIGGER_TOKEN|CONDITION_TOKEN)\s+[\w:]+|\bs_token\w*)\s*\(\s*\"([^\"]+)\"')
     dev_re=re.compile(r'DEVCON_COMMAND\(\s*[^,]+,\s*"([^"]+)"',re.S)
     edb_re=re.compile(r'\{\s*"([a-z][a-z0-9_]+)"\s*,\s*CondKw::')
     for root in roots:
@@ -167,7 +169,7 @@ def main():
             new=newmap[kind].get(k,{})
             missing.append({**v,'new':new.get('new',False),'version':new.get('section',''),'md_url':new.get('url','')})
         extra=[v for k,v in sorted(source.get(kind,{}).items()) if k not in documented]
-        report['categories'][kind]={'documented':len(documented),'source':len(impl),'missing_count':len(missing),'missing':missing,'source_extra_count':len(extra),'source_extra':extra[:80]}
+        report['categories'][kind]={'documented':len(documented),'source':len(impl),'missing_count':len(missing),'missing':missing,'source_extra_count':len(extra),'source_extra':extra[:80],'stub_count':sum(1 for x in impl if x in STUB_COMMANDS),'stubs':sorted(x for x in impl if x in STUB_COMMANDS)}
         report['new_missing'][kind]=[m for m in missing if m.get('new')]
     # console docs/source
     src_console={k.lower():v for k,v in source.get('console',{}).items()}
@@ -183,6 +185,8 @@ def main():
     for kind,label in [('command','Commands'),('condition','Conditions'),('event','Events')]:
         c=report['categories'][kind]
         md.append(f'## {label}\n'); md.append(f'- Documented: {c["documented"]}\n- Found in source: {c["source"]}\n- Missing: {c["missing_count"]}\n- Source-only: {c["source_extra_count"]}\n')
+        if c.get('stub_count'):
+            md.append(f'**{c["stub_count"]} parser-compatible no-op compatibility stubs are included in source; they parse but do not implement the underlying UI behaviour yet.**\n')
         md.append('### Missing\n'); md.append('| Identifier | New | Section | Doc link |'); md.append('|---|---|---|---|')
         for m in c['missing']:
             md.append(f"| `{m['identifier']}` | {'yes' if m.get('new') else ''} | {m.get('version','')} | [doc]({m['url']}) |")

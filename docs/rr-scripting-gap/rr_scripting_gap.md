@@ -9,70 +9,24 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 
 | Surface | Documented | Found in source | Missing |
 |---|---:|---:|---:|
-| Commands | 265 | 248 | 48 |
-| Conditions | 325 | 330 | 19 |
-| Events | 249 | 181 | 84 |
+| Commands | 265 | 296 | 0 |
+| Conditions | 325 | 334 | 15 |
+| Events | 249 | 212 | 53 |
 | Console commands | 83 | 192 | 21 |
 
 ## Commands
 
 - Documented: 265
-- Found in source: 248
-- Missing: 48
+- Found in source: 296
+- Missing: 0
 - Source-only: 31
+
+**48 parser-compatible no-op compatibility stubs are included in source; they parse but do not implement the underlying UI behaviour yet.**
 
 ### Missing
 
 | Identifier | New | Section | Doc link |
 |---|---|---|---|
-| `advance_completed_tasks` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L426) |
-| `block_unit_selection` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L314) |
-| `box_drag_selection` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L370) |
-| `clear_restrict_battle_movement` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L265) |
-| `clear_restrict_strat_movement` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L62) |
-| `clear_strat_selection_unblocker` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L335) |
-| `close_news_panel` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L398) |
-| `control_feral_anim` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1866) |
-| `disable_agent_hub` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L153) |
-| `disable_agent_hub_all` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L139) |
-| `disable_diplomacy_ui` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L76) |
-| `disable_move_retinue` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L300) |
-| `disable_move_retinue_all` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L286) |
-| `disable_pause_shortcut_in_campaign` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1049) |
-| `disable_popups` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1028) |
-| `disable_specific_shortcut` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L412) |
-| `e_select_unit` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1852) |
-| `enable_agent_hub` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L160) |
-| `enable_agent_hub_all` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L146) |
-| `enable_diplomacy_voices` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L83) |
-| `enable_move_retinue` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L307) |
-| `enable_move_retinue_all` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L293) |
-| `enable_unit_voices` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L90) |
-| `end_benchmark` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1042) |
-| `force_deselect_trigger` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L363) |
-| `force_diplomacy` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L202) |
-| `force_settlement_tab` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L377) |
-| `open_siege_scroll` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1859) |
-| `open_stop_tutorial_confirmation_dialog` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L342) |
-| `point_at_agent_hub` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L167) |
-| `point_at_diplomacy_offer` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L272) |
-| `point_at_move_retinue` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L279) |
-| `point_at_strat_position_alt` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1428) |
-| `restrict_battle_movement` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L258) |
-| `restrict_strat_movement` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L69) |
-| `set_advice_page` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L419) |
-| `set_all_ao_visible` | yes | New 2.0.4 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1169) |
-| `set_ao_visible` | yes | New 2.0.4 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1162) |
-| `set_marriage_allowed` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L174) |
-| `show_annotations` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1845) |
-| `show_building_info` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1880) |
-| `start_benchmark` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1035) |
-| `strat_selection_unblocker` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L328) |
-| `toggle_minimap` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L391) |
-| `trigger_marriage_proposal` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L181) |
-| `ui_card_selection_lock` | yes | New 2.0.0 -> 2.0.3 Commands | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L405) |
-| `ui_indicator` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1810) |
-| `ui_indicator_remove` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_commands.txt#L1817) |
 
 <details><summary>Source-only identifiers</summary>
 
@@ -114,8 +68,8 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 ## Conditions
 
 - Documented: 325
-- Found in source: 330
-- Missing: 19
+- Found in source: 334
+- Missing: 15
 - Source-only: 24
 
 ### Missing
@@ -123,11 +77,8 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 | Identifier | New | Section | Doc link |
 |---|---|---|---|
 | `ConstructionItemClicked` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2169) |
-| `DistanceHome` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L1656) |
-| `FeralSettlementAutoManaged` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2565) |
 | `FeralUIType` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2916) |
 | `HomeSettlementBuildingExists` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2340) |
-| `I_AmountOfUnitInSettlement` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2223) |
 | `I_AnnotationDisplayed` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2907) |
 | `I_IsTutorialEnabled` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2151) |
 | `I_UnitCardSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2232) |
@@ -135,7 +86,6 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 | `RecruitmentItemClicked` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2178) |
 | `RegionMerchantCount` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L1674) |
 | `RegionTradingResource` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L1629) |
-| `RemasteredEducation` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L1467) |
 | `ScrollDidOpen` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2196) |
 | `Toggled` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L2106) |
 | `TradingExotic` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_conditions.txt#L1638) |
@@ -152,22 +102,22 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 - `CityPopulation` — src/game_rtw/settlement_state_inspection.cpp:1311
 - `EventCounter` — src/game_rtw/game_state_inspection.cpp:618
 - `EventCounterType` — src/game_rtw/game_state_inspection.cpp:524
-- `FactionExportsResource` — src/game_rtw/settlement_state_inspection.cpp:2117
-- `FactionImportsResource` — src/game_rtw/settlement_state_inspection.cpp:2086
-- `FactionOwnsResource` — src/game_rtw/settlement_state_inspection.cpp:2057
+- `FactionExportsResource` — src/game_rtw/settlement_state_inspection.cpp:2119
+- `FactionImportsResource` — src/game_rtw/settlement_state_inspection.cpp:2088
+- `FactionOwnsResource` — src/game_rtw/settlement_state_inspection.cpp:2059
 - `FatherAncillary` — src/game_rtw/character_state_inspection.cpp:1743
-- `HasHiddenResource` — src/game_rtw/settlement_state_inspection.cpp:1951
+- `HasHiddenResource` — src/game_rtw/settlement_state_inspection.cpp:1953
 - `HasTradeAgreementWith` — src/game_rtw/faction_state_inspection.cpp:731
 - `HighestAttSharedChar` — src/game_rtw/character_state_inspection.cpp:411
 - `HighestTraitSharedChar` — src/game_rtw/character_state_inspection.cpp:494
 - `I_EventCounter` — src/game_rtw/game_state_inspection.cpp:660
-- `I_NumBuildingsFaction` — src/game_rtw/settlement_state_inspection.cpp:2268
+- `I_NumBuildingsFaction` — src/game_rtw/settlement_state_inspection.cpp:2270
 - `I_NumCharacterFaction` — src/game_rtw/character_state_inspection.cpp:1923
 - `IsAtWar` — src/game_rtw/faction_state_inspection.cpp:1804
 - `IsSeason` — src/game_rtw/game_state_inspection.cpp:366
 - `SenateOffice` — src/game_rtw/game_state_inspection.cpp:581
-- `SettlementFoodTurnsRemaining` — src/game_rtw/settlement_state_inspection.cpp:1600
-- `SettlementUnderSiege` — src/game_rtw/settlement_state_inspection.cpp:1705
+- `SettlementFoodTurnsRemaining` — src/game_rtw/settlement_state_inspection.cpp:1602
+- `SettlementUnderSiege` — src/game_rtw/settlement_state_inspection.cpp:1707
 
 </details>
 
@@ -175,8 +125,8 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 ## Events
 
 - Documented: 249
-- Found in source: 181
-- Missing: 84
+- Found in source: 212
+- Missing: 53
 - Source-only: 16
 
 ### Missing
@@ -187,9 +137,7 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 | `AdvisorOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1189) |
 | `AgentHubOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1089) |
 | `AgentListPopulated` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L539) |
-| `AgentSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L569) |
 | `AmbushMode` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1229) |
-| `AssassinSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1054) |
 | `BattleMapGesture` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1074) |
 | `BattleMinimapAction` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L189) |
 | `BattleNewsTabOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1244) |
@@ -199,46 +147,25 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 | `BattleUnitActionStatus` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L584) |
 | `CampaignDoingBadly` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1069) |
 | `CampaignMapGesture` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1064) |
-| `CharacterInfoScreen` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1129) |
-| `ConstructionItemClicked` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L519) |
-| `ConstructionPopulated` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L534) |
 | `ContextPopupInteraction` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L949) |
 | `DiplomacyConstructingCounterOffer` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L959) |
 | `DiplomacyConstructingOffer` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L954) |
 | `DiplomacyOpponentPresentsCounterOffer` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L969) |
 | `DiplomacyOpponentPresentsOffer` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L964) |
-| `DiplomacyScrollPopulated` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L589) |
-| `DiplomaticStandingShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1104) |
 | `ElectionResults` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1219) |
 | `EmbargoIsAvailable` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1254) |
-| `EnemyCharacterSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1139) |
 | `EnemySettlementSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1149) |
 | `EnteredCityView` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L184) |
 | `EnterTacticalMode` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L199) |
-| `FactionDetails` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1009) |
-| `FactionFactions` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1004) |
-| `FactionFamilyTree` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1014) |
-| `FactionFinancesShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1109) |
-| `FactionLists` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1024) |
-| `FactionRankings` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1019) |
-| `FactionSenate` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L979) |
-| `FactionSenateFloor` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L999) |
-| `FactionSenateMissions` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L989) |
-| `FactionSenateOfficials` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L994) |
 | `FactionSenatePolicy` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L984) |
-| `FactionSummary` |  |  | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L974) |
 | `FailedToEndTurn` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1269) |
-| `FamilyTreeShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1114) |
 | `FeralNewsVisible` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1084) |
-| `FleetSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1059) |
 | `FormationTypesShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1194) |
-| `FriendlyCharacterSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1134) |
 | `FriendlySettlementSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1144) |
 | `HideBattleUI` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1079) |
 | `HighTaxesCauseDisorder` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1264) |
 | `ItemDeselected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L594) |
 | `MapOverlayOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1154) |
-| `MerchantSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1199) |
 | `MergeArmiesOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1209) |
 | `MissionSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L564) |
 | `MoveRetinueAncillaryDeselected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L559) |
@@ -250,20 +177,12 @@ Docs: `/mnt/data/08_Projects/rex-m2ex-offshoot-stuff/feral-docs/repo/documentati
 | `NewsTabOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1239) |
 | `OwnFactionDetailsOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1099) |
 | `QuickListsOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1249) |
-| `RebelCharacterSelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1259) |
-| `RecruitmentItemClicked` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L524) |
-| `RecruitmentPopulated` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L529) |
 | `RoutesBlockaded` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1214) |
-| `ScrollDidOpen` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L574) |
 | `SelectionAssistPossible` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L929) |
 | `SendAgentPanel` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1119) |
 | `SettlementButtonPressed` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L934) |
 | `SettlementCharacter` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1029) |
-| `SettlementDetailsShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1124) |
-| `SettlementOverview` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1039) |
-| `SettlementTrade` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1034) |
 | `SiegeDetailsShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1159) |
-| `SpySelected` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1044) |
 | `TacticalMapShown` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1169) |
 | `UnitInfoOpened` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L599) |
 | `UnitsGrouped` | yes | New 2.0.0 -> 2.0.3 Events | [doc](https://github.com/FeralInteractive/romeremastered/blob/main/documentation/feature_guides/scripts/docudemon_events.txt#L1179) |
