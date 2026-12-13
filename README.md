@@ -71,3 +71,7 @@ Do **not** upload full commercial game data, copyrighted assets, account details
 - `tools/install_pack.py` — copies an overlay pack into a selected mod folder
 - `.github/ISSUE_TEMPLATE/test-report.yml` — evidence submission form
 - `docs/` — design and privacy notes
+
+## License
+
+The hub's own framework, tools and documentation are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license (CC BY-NC-SA 4.0) plus a source-availability requirement: derivatives keep the same license, software that includes it stays open source, and nothing may be sold or charged for. See [LICENSE](LICENSE) for the full terms. This license does not cover game data, engine content or third-party documentation, which remain under their own terms.
