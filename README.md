@@ -58,6 +58,20 @@ Feral’s documentation is public; the generated indexes below are convenience s
 
 Known feature areas covered by private test packs include native prompts, religion changes, the merged 2022 senate paths and UI cards. Publicly reported results will still be summarised in [MATRIX.md](MATRIX.md).
 
+## More works
+
+Other REX/M2EX projects from the same account (offline list; links open in your browser):
+
+- [m2tw-build-tool](https://github.com/unlimited-fun-ship-it/m2tw-build-tool) — Build pipeline, launcher and PyQt5 Build Manager for REX/M2EX.
+- [rex-m2ex-menu-campaign-battle-ui-editor](https://github.com/unlimited-fun-ship-it/rex-m2ex-menu-campaign-battle-ui-editor) — Menu, campaign and battle UI editor for REX/M2EX.
+- [rex-m2ex-save-editor](https://github.com/unlimited-fun-ship-it/rex-m2ex-save-editor) — Standalone campaign save editor for REX and M2EX.
+- [totalwar-script-converter](https://github.com/unlimited-fun-ship-it/totalwar-script-converter) — Converts classic Total War / REX campaign scripts to Squirrel.
+- [rex-squirrel-guide](https://github.com/unlimited-fun-ship-it/rex-squirrel-guide) — Squirrel/Quirrel scripting guide for the REX community patch.
+- [squirrel-api-documentation](https://github.com/unlimited-fun-ship-it/squirrel-api-documentation) — Squirrel/Quirrel API documentation parser.
+- [All my public projects](https://github.com/unlimited-fun-ship-it?tab=repositories)
+
+Print this list with `python tools/rex_check.py --more-works` (or `rex_testhub --more-works`). The list is hardcoded, so it needs no matrix, GitHub account or network access.
+
 ## Safety and privacy
 
 Do **not** upload full commercial game data, copyrighted assets, account details, or unredacted personal paths. Read [docs/PRIVACY.md](docs/PRIVACY.md) before posting logs or crash reports.

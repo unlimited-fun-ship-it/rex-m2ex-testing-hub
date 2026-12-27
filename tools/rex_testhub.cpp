@@ -229,6 +229,35 @@ static void write_launch_bat(const fs::path& game, const string& id, const strin
     std::cout << "launcher " << bat << "\n";
 }
 
+// More works: offline sibling list (no network, no matrix needed). Edit to update.
+struct MoreWork { const char* name; const char* url; const char* description; };
+static const MoreWork MORE_WORKS[] = {
+    {"m2tw-build-tool", "https://github.com/unlimited-fun-ship-it/m2tw-build-tool",
+     "Build pipeline, launcher and PyQt5 Build Manager for REX/M2EX."},
+    {"rex-m2ex-menu-campaign-battle-ui-editor",
+     "https://github.com/unlimited-fun-ship-it/rex-m2ex-menu-campaign-battle-ui-editor",
+     "Menu, campaign and battle UI editor for REX/M2EX."},
+    {"rex-m2ex-save-editor", "https://github.com/unlimited-fun-ship-it/rex-m2ex-save-editor",
+     "Standalone campaign save editor for REX and M2EX."},
+    {"totalwar-script-converter", "https://github.com/unlimited-fun-ship-it/totalwar-script-converter",
+     "Converts classic Total War / REX campaign scripts to Squirrel."},
+    {"rex-squirrel-guide", "https://github.com/unlimited-fun-ship-it/rex-squirrel-guide",
+     "Squirrel/Quirrel scripting guide for the REX community patch."},
+    {"squirrel-api-documentation", "https://github.com/unlimited-fun-ship-it/squirrel-api-documentation",
+     "Squirrel/Quirrel API documentation parser."},
+};
+static const char* const ALL_PROJECTS_URL = "https://github.com/unlimited-fun-ship-it?tab=repositories";
+
+static string format_more_works() {
+    string out = "More works (REX/M2EX projects by unlimited-fun-ship-it):\n";
+    for (const MoreWork& work : MORE_WORKS) {
+        out += "  "; out += work.name; out += " - "; out += work.description; out += "\n    ";
+        out += work.url; out += "\n";
+    }
+    out += "All my public projects: "; out += ALL_PROJECTS_URL;
+    return out;
+}
+
 static void usage() {
     std::cout <<
       "rex_testhub - REX/M2EX build detector and private test-pack installer\n\n"
@@ -236,6 +265,7 @@ static void usage() {
       "  rex_testhub list [--matrix <matrix.json>]\n"
       "  rex_testhub install --pack <id> --game-dir <path> [--matrix <matrix.json>] [--force]\n"
       "  rex_testhub batch --game-dir <path> [--matrix <matrix.json>] [--force]\n"
+      "  rex_testhub --more-works\n"
       "  rex_testhub help\n\n"
       "Packs with install=modfolder are copied to <game>/mods/<pack-id>;\n"
       "a <pack-id>.bat launcher is written to the game directory.\n";
@@ -246,6 +276,10 @@ int main(int argc, char** argv) {
         if (argc < 2) { usage(); return 2; }
         string cmd = argv[1];
         if (cmd == "help" || cmd == "--help" || cmd == "-h") { usage(); return 0; }
+        if (cmd == "--more-works" || cmd == "more-works") {
+            std::cout << format_more_works() << "\n";
+            return 0;
+        }
         std::map<string,string> args;
         bool json = false, force = false;
         for (int i = 2; i < argc; ++i) {

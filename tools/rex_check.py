@@ -23,6 +23,34 @@ BUILD_RE = re.compile(rb"development\s+x(?:64|86)\s+([0-9a-fA-F]{7,40})")
 GIT_RE = re.compile(rb"git:\s*([0-9a-fA-F]{7,40})")
 DATE_RE = re.compile(rb"((?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}\s+\d{4})")
 
+# Offline "More works" list: sibling REX/M2EX projects from the same account.
+# Hardcoded on purpose — printing it makes no network calls. Edit this tuple to update.
+MORE_WORKS: tuple[tuple[str, str, str], ...] = (
+    ("m2tw-build-tool", "https://github.com/unlimited-fun-ship-it/m2tw-build-tool",
+     "Build pipeline, launcher and PyQt5 Build Manager for REX/M2EX."),
+    ("rex-m2ex-menu-campaign-battle-ui-editor",
+     "https://github.com/unlimited-fun-ship-it/rex-m2ex-menu-campaign-battle-ui-editor",
+     "Menu, campaign and battle UI editor for REX/M2EX."),
+    ("rex-m2ex-save-editor", "https://github.com/unlimited-fun-ship-it/rex-m2ex-save-editor",
+     "Standalone campaign save editor for REX and M2EX."),
+    ("totalwar-script-converter", "https://github.com/unlimited-fun-ship-it/totalwar-script-converter",
+     "Converts classic Total War / REX campaign scripts to Squirrel."),
+    ("rex-squirrel-guide", "https://github.com/unlimited-fun-ship-it/rex-squirrel-guide",
+     "Squirrel/Quirrel scripting guide for the REX community patch."),
+    ("squirrel-api-documentation", "https://github.com/unlimited-fun-ship-it/squirrel-api-documentation",
+     "Squirrel/Quirrel API documentation parser."),
+)
+ALL_PROJECTS_URL = "https://github.com/unlimited-fun-ship-it?tab=repositories"
+
+
+def format_more_works() -> str:
+    lines = ["More works (REX/M2EX projects by unlimited-fun-ship-it):"]
+    for name, url, description in MORE_WORKS:
+        lines.append(f"  {name} - {description}")
+        lines.append(f"    {url}")
+    lines.append(f"All my public projects: {ALL_PROJECTS_URL}")
+    return "\n".join(lines)
+
 
 def load_matrix(path: str | None, offline: bool) -> tuple[dict, str]:
     if path:
@@ -131,7 +159,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--matrix", help="Path to matrix.json (defaults to local repo copy)")
     ap.add_argument("--offline", action="store_true", help="Never fetch the matrix from GitHub")
     ap.add_argument("--json", action="store_true", help="Machine-readable output")
+    ap.add_argument("--more-works", action="store_true", help="list related REX/M2EX projects and exit")
     args = ap.parse_args(argv)
+
+    if args.more_works:
+        print(format_more_works())
+        return 0
 
     matrix_path = Path(args.matrix).resolve() if args.matrix else Path(__file__).resolve().parent.parent / DEFAULT_MATRIX
     root = matrix_path.parent
